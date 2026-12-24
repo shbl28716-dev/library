@@ -110,3 +110,72 @@ int main()
         }
     }
 }
+/*output:
+--- LIBRARY MANAGEMENT ---
+1. Add Book
+2. Register Student
+3. Issue Book
+4. Return Book
+5. Calculate Fine
+6. Exit
+Enter choice: 1
+Enter Book ID: 123
+Book added successfully!
+
+--- LIBRARY MANAGEMENT ---
+1. Add Book
+2. Register Student
+3. Issue Book
+4. Return Book
+5. Calculate Fine
+6. Exit
+Enter choice: 2
+Enter Student ID: 123
+Student registered!
+
+--- LIBRARY MANAGEMENT ---
+1. Add Book
+2. Register Student
+3. Issue Book
+4. Return Book
+5. Calculate Fine
+6. Exit
+Enter choice: 3
+Enter Book ID: 123
+Enter Student ID: 123
+Book issued successfully!
+
+--- LIBRARY MANAGEMENT ---
+1. Add Book
+2. Register Student
+3. Issue Book
+4. Return Book
+5. Calculate Fine
+6. Exit
+Enter choice: 4
+Enter Book ID: 123
+Book returned successfully!
+
+--- LIBRARY MANAGEMENT ---
+1. Add Book
+2. Register Student
+3. Issue Book
+4. Return Book
+5. Calculate Fine
+6. Exit
+Enter choice: 5
+Enter fine amount: 220
+Fine = Rs.220
+
+--- LIBRARY MANAGEMENT ---
+1. Add Book
+2. Register Student
+3. Issue Book
+4. Return Book
+5. Calculate Fine
+6. Exit
+Enter choice: 6
+
+
+...Program finished with exit code 0
+Press ENTER to exit console.*/
